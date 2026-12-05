@@ -1,0 +1,15 @@
+<resources>
+    <string name="dictation_service_label">VoicePolish floating mic</string>
+    <string name="dictation_service_description">Shows the microphone beside your keyboard and inserts the transcript into the field you chose. Recording starts only when you tap the microphone. You can choose on-device recognition or Groq in VoicePolish.</string>
+    <string name="floating_mic">Start VoicePolish dictation</string>
+    <string name="dictation_start_failed">Could not open dictation. Tap the microphone again.</string>
+    <string name="transcript_copied_fallback">Transcript copied. Paste it where you want it.</string>
+    <style name="DictationTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.22</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>
